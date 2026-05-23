@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sejarah Lahirnya Pancasila</title>
+    <style>
+        :root {
+            --primary: #8B0000;
+            --secondary: #B22222;
+            --accent: #FFD700;
+            --dark: #2B2D42;
+            --light: #F8F9FA;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: var(--accent);
+            font-weight: 500;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .intro {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 3rem;
+            border-left: 5px solid var(--accent);
+        }
+
+        .intro h2 {
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        /* Timeline Style */
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: var(--primary);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+        }
+
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            right: -10px;
+            background-color: white;
+            border: 4px solid var(--accent);
+            top: 15px;
+            border-radius: 50%;
+            z-index: 1;
+            transition: all 0.3s ease;
+        }
+
+        .left {
+            left: 0;
+        }
+
+        .right {
+            left: 50%;
+        }
+
+        .right::after {
+            left: -10px;
+        }
+
+        .content {
+            padding: 1.5rem;
+            background-color: white;
+            position: relative;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .content:hover {
+            transform: translateY(-5px);
+        }
+
+        .content h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .date {
+            display: inline-block;
+            background-color: var(--accent);
+            color: var(--dark);
+            font-weight: bold;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            margin-bottom: 0.8rem;
+        }
+
+        footer {
+            background-color: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 4rem;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media screen and (max-width: 768px) {
+            .timeline::after {
+                left: 31px;
+            }
+
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+
+            .timeline-item::after {
+                left: 21px;
+                right: auto;
+            }
+
+            .right {
+                left: 0%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sejarah Lahirnya Pancasila</h1>
+        <p>Media Pembelajaran Interaktif Dasar Negara Indonesia</p>
+    </header>
+
+    <div class="container">
+        <section class="intro">
+            <h2>Pengantar</h2>
+            <p>Pancasila tidak lahir secara instan. Ia merupakan hasil buah pemikiran murni, diskusi mendalam, dan kompromi luhur dari para pendiri bangsa (Founding Fathers) yang dirumuskan menjelang kemerdekaan Indonesia. Mari pelajari linimasa perjalanannya di bawah ini.</p>
+        </section>
+
+        <section class="timeline">
+            
+            <div class="timeline-item left">
+                <div class="content">
+                    <span class="date">1 Maret 1945</span>
+                    <h3>Pembentukan BPUPKI</h3>
+                    <p>Jepang mengumumkan pembentukan <em>Dokuritsu Junbi Cosakai</em> (Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan Indonesia) untuk menarik simpati rakyat Indonesia.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item right">
+                <div class="content">
+                    <span class="date">29 Mei - 1 Juni 1945</span>
+                    <h3>Sidang Pertama BPUPKI</h3>
+                    <p>Sidang ini difokuskan untuk merumuskan dasar negara Indonesia merdeka. Tiga tokoh utama; Muh. Yamin, Soepomo, dan Ir. Soekarno menyampaikan gagasan mereka mengenai dasar negara.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item left">
+                <div class="content">
+                    <span class="date">1 Juni 1945</span>
+                    <h3>Lahirnya Istilah Pancasila</h3>
+                    <p>Ir. Soekarno menyampaikan pidato legendarisnya yang mengusulkan lima asas dasar negara yang ia sebut dengan nama <strong>Pancasila</strong>. Tanggal ini kini diperingati sebagai Hari Lahir Pancasila.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item right">
+                <div class="content">
+                    <span class="date">22 Juni 1945</span>
+                    <h3>Piagam Jakarta (Jakarta Charter)</h3>
+                    <p>Panitia Sembilan yang dibentuk BPUPKI berhasil menyusun kompromi politik dokumen rancangan asas dasar negara yang dikenal sebagai Piagam Jakarta.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item left">
+                <div class="content">
+                    <span class="date">18 Agustus 1945</span>
+                    <h3>Pengesahan Pancasila</h3>
+                    <p>Sehari setelah proklamasi, PPKI mengesahkan UUD 1945. Pada bagian Pembukaan (Mukaddimah), teks Pancasila resmi disahkan sebagai Dasar Negara dengan perubahan pada sila pertama demi persatuan bangsa.</p>
+                </div>
+            </div>
+
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Aplikasi Sejarah Pancasila | Dikembangkan untuk Pembelajaran Sejarah</p>
+    </footer>
+
+</body>
+</html>
